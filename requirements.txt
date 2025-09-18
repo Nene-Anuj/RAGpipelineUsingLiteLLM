@@ -1,0 +1,9 @@
+fastapi
+litellm
+pdfplumber
+python-dotenv
+redis
+Requests
+streamlit
+uvicorn
+python-multipart
